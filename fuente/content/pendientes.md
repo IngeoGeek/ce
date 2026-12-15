@@ -1,0 +1,16 @@
+- **Seis casos** quedan marcados «verificar» en la app (M30q24, M31q27, M35q22, M42q25 y dos del banco común). Su regla está explicada, pero una parte del texto legal no se leyó en la fuente oficial.
+- **Tablas de antecedentes del nivel profesional** (Resolución 076 de 2026, arts. 28 y 29, modificados por la Resolución 133): la app no las transcribe.
+- **Formato de la prueba de 2026**: no hay guía de orientación publicada. La app entrena con casos de cuatro opciones; el número de preguntas y la forma de la prueba comportamental se ajustan cuando salga la guía.
+- **CPACA después de la Ley 2080 de 2021**: algunos artículos (169 a 175, 243, 247, 269 a 271 y 303) se tomaron de compilaciones que podían no tener la última versión. Los casos que dependen de ellos están marcados o explicados con la regla general.
+- **Ley 2220 de 2022**: se leyeron en la fuente oficial (Función Pública) los arts. 86 a 145 y se comprobaron los que citan los casos (89, 90, 92, 93, 95, 96, 98, 100, 102, 106, 107, 110, 113, 117, 119).
+- **Caducidad de la acción de repetición**: el CPACA (art. 164) dice 2 años y la Ley 678 de 2001 (art. 11, modificado por la Ley 2195 de 2022) dice 5. El caso que la usa explica el conflicto y está marcado.
+- **Ley 1098 de 2006 y Código General del Proceso**: se leyeron en compilaciones con notas hasta 2019, más las Leyes 1878 de 2018 y 2126 de 2021. Revise reformas posteriores antes del examen.
+- **Ley 906 de 2004 y Código Penal**: compilaciones con notas hasta 2019; la Ley 2197 de 2022 no se usó.
+- **Ley 1448 de 2011**: se tuvo en cuenta la Ley 2421 de 2024 (leída hasta el art. 48) y el plazo de 3 años para declarar de la Ley 2343 de 2023.
+- **Laboral**: la Ley 2381 de 2024 (reforma pensional) no se usó porque no se confirmó su vigencia; la Ley 2466 de 2025 se leyó en parte.
+- **Sentencias cuya parte resolutiva no se leyó completa**: T-025 de 2004, T-622 de 2016, SU-080 de 2020, T-488 de 2014, C-516 de 2007, C-030 de 2023 y C-029 de 2009. Los casos usan la regla que la sentencia fijó, no el detalle de sus órdenes.
+- **Función preventiva**: ninguna norma de la PGN usa la palabra «coadministración»; la app la deduce del art. 121 de la Constitución y de la Resolución 132 de 2014. La Resolución 161 de 2023 solo se vio en una copia no oficial.
+- **Caducidad de la acción disciplinaria**: la regla exacta no se encontró en la fuente oficial en esta revisión.
+- **Ley 1563 de 2012 (arbitraje)**: los arts. 2 y 12 se leyeron por un resumen, no en el texto oficial.
+- **Diccionario de competencias de la PGN**: el encabezado de «Impacto e influencia, nivel B» puede tener un error en el diccionario publicado; la app usa el nivel A que pide la convocatoria.
+- **La fecha de la prueba escrita.**

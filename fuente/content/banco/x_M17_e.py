@@ -1,0 +1,68 @@
+# -*- coding: utf-8 -*-
+"""Banco v1.4 · M17 Servicio al ciudadano, accesibilidad y trámites. Casos propios en estilo calibrado (q25-q30)."""
+from _h import MQ
+
+QS = [
+MQ('M17q25', 'En la ventanilla de la Procuraduría Provincial de Duitama hay una fila de ocho personas que esperan turno para radicar documentos. Llega una mujer en avanzado estado de embarazo y, detrás de ella, un señor de 82 años con bastón. Una persona de la fila protesta y dice que todos deben esperar su turno en igualdad de condiciones.',
+   'De acuerdo con los derechos de las personas ante las autoridades previstos en el CPACA, el auxiliar que atiende la ventanilla debe',
+  ('dar atención preferente a la mujer gestante y al adulto mayor, porque la ley les reconoce el derecho a una atención especial y prioritaria', 'CPACA, art. 5, num. 6: atención especial y preferente.'),
+  [('atenderlos en el orden de llegada, porque el principio de igualdad impide dar a cualquier persona un trato distinto del que reciben los demás usuarios', 'La igualdad real exige atención preferente a estos grupos.'),
+   ('pedirles que vuelvan otro día, porque la atención preferente solo procede cuando la entidad tiene una ventanilla especial habilitada para ese fin', 'No se condiciona a tener una ventanilla especial.'),
+   ('preguntar a los demás usuarios de la fila si están de acuerdo, porque la atención preferente depende de que la fila la acepte por mayoría', 'Es un derecho legal, no depende del acuerdo de la fila.')],
+  'Ley 1437 de 2011, art. 5, num. 6', lib='L1437', d=1, b=3, f='mejor',
+  r='Gestantes, adultos mayores, niños, personas con discapacidad: atención preferente.'),
+
+MQ('M17q26', 'El horario de atención al público de la Procuraduría Regional de Sucre termina a las 4:00 p. m. A las 3:55 p. m. todavía hay cinco personas dentro de la sala de espera con su turno. A las 4:00 p. m., el coordinador indica al auxiliar que cierre la ventanilla y pida a esas personas que regresen al día siguiente.',
+   'Considerando los deberes de las autoridades en la atención al público según el CPACA, lo que corresponde al auxiliar es',
+  ('atender a las cinco personas, porque deben atenderse todas las que ingresaron a la oficina dentro del horario de atención', 'CPACA, art. 7, num. 3.'),
+  [('cerrar la ventanilla a las 4:00 p. m., porque el horario de atención fijado por la entidad es obligatorio y no admite excepciones por ningún motivo', 'Quien ingresó en el horario debe ser atendido.'),
+   ('atender solo a las personas que tengan derecho a atención preferente y pedir a las demás que vuelvan, porque así se respeta el horario de cierre', 'Deben atenderse todas las que ingresaron.'),
+   ('recibir los documentos sin radicarlos y pedir a las personas que vuelvan por el número de radicado, porque después del cierre no se puede radicar', 'Se debe atender y radicar normalmente.')],
+  'Ley 1437 de 2011, art. 7, num. 3', lib='L1437', d=1, b=3, f='mejor',
+  r='Quien entró en el horario de atención se atiende, aunque se pase la hora.'),
+
+MQ('M17q27', 'Un ciudadano molesto porque su trámite no ha avanzado empieza a insultar a gritos a la auxiliar que lo atiende en la Procuraduría Provincial de Neiva. Ella, con calma, le recuerda que desea ayudarle y le pide que se dirija a ella con respeto. Un compañero le dice que debió negarse a atenderlo y llamar de inmediato a la policía.',
+   'De acuerdo con los deberes de las personas y de las autoridades en la atención al público según el CPACA, la actuación de la auxiliar fue',
+  ('adecuada, porque mantuvo un trato respetuoso y pidió al ciudadano cumplir su deber de tratar con respeto a los servidores', 'CPACA, art. 6, num. 4, y art. 7, num. 1.'),
+  [('inadecuada, porque cualquier usuario que levanta la voz pierde de inmediato su derecho a ser atendido y la servidora debe suspender la atención', 'El ciudadano conserva sus derechos; se le pide respeto.'),
+   ('inadecuada, porque los servidores deben aceptar sin decir nada cualquier trato que les den los ciudadanos, ya que su deber es servirles', 'Las personas también tienen el deber de tratar con respeto.'),
+   ('adecuada solo si después presenta una queja disciplinaria contra el ciudadano, porque los particulares son disciplinables por insultar a un servidor', 'Los particulares no son disciplinables por esto.')],
+  'Ley 1437 de 2011, arts. 6, num. 4, y 7, num. 1', lib='L1437', d=2, b=3, f='mejor',
+  r='Trato respetuoso en ambas direcciones: deber del servidor y del ciudadano.'),
+
+MQ('M17q28', 'Una ciudadana radicó una solicitud de certificación en la Secretaría General hace una semana. Llama por teléfono para saber en qué va su trámite y en qué dependencia está. El auxiliar que contesta le dice que no puede informarle nada hasta que haya una respuesta definitiva, porque así evita confusiones.',
+   'Considerando los derechos de las personas ante las autoridades previstos en el CPACA, el auxiliar debió',
+  ('informarle el estado de su trámite, porque las personas tienen derecho a conocerlo, salvo que exista una reserva legal', 'CPACA, art. 5, num. 2: conocer el estado del trámite.'),
+  [('negarse a dar información, porque el estado de un trámite solo puede conocerse por escrito y una vez que la entidad haya proferido la decisión de fondo', 'El derecho comprende conocer el estado en cualquier momento.'),
+   ('pedirle que presente una nueva petición escrita para conocer el estado, porque las llamadas telefónicas no permiten dar información de trámites', 'Puede informarse por el canal en que se consulta.'),
+   ('informarle solo si paga la expedición de una constancia, porque conocer el estado de un trámite tiene costo', 'Conocer el estado del trámite no tiene costo.')],
+  'Ley 1437 de 2011, art. 5, num. 2', lib='L1437', d=1, b=3, f='mejor',
+  r='El ciudadano puede conocer en cualquier momento el estado de su trámite.'),
+
+MQ('M17q29', 'La PGN habilita un formulario en línea para solicitar certificados. Un campesino de una vereda de Santander, sin acceso a internet ni correo electrónico, llega a la Procuraduría Provincial de San Gil a pedir un certificado. La auxiliar le indica que desde este año ese trámite solo se recibe por el formulario web.',
+   'De acuerdo con los deberes de las autoridades en la atención al público según el CPACA, la auxiliar debió',
+  ('recibir la solicitud por un medio alternativo, porque la entidad debe permitirlo a quienes no tienen acceso a los medios tecnológicos', 'CPACA, art. 7, num. 8: medios alternativos.'),
+  [('exigirle que consiga un correo electrónico, porque una vez la entidad adopta medios tecnológicos todos los ciudadanos deben usarlos sin excepción', 'La ley obliga a permitir medios alternativos.'),
+   ('indicarle que pida a un familiar que llene el formulario en otra ciudad, porque la auxiliar no tiene competencia para recibir la solicitud presencial', 'La entidad debe recibirla directamente por un medio alternativo.'),
+   ('negar la solicitud de forma definitiva, porque los trámites que se crean en línea dejan de existir en los demás canales de atención de la entidad', 'Debe mantenerse un medio alternativo.')],
+  'Ley 1437 de 2011, art. 7, num. 8', lib='L1437', d=1, b=3, f='mejor',
+  r='Trámites en línea: siempre un medio alternativo para quien no tiene acceso.'),
+
+MQ('M17q30', 'Un ciudadano venezolano que vive en Cúcuta presenta en la Procuraduría Regional de Norte de Santander una petición para conocer el estado de una queja que interpuso. Solo tiene su documento de identidad venezolano. El auxiliar duda en radicarla, porque considera que el derecho de petición solo está garantizado para los nacionales colombianos.',
+   'Considerando el derecho de petición en la Constitución y en el CPACA, usted le indica al auxiliar que debe',
+  ('radicar y tramitar la petición en los términos ordinarios, porque el derecho de petición corresponde a toda persona, sin importar su nacionalidad', 'CP, art. 23; CPACA, art. 13: toda persona.'),
+  [('negar la radicación, porque los extranjeros solo pueden presentar peticiones por medio del consulado de su país ante el Ministerio de Relaciones Exteriores', 'El derecho de petición no exige intermediación consular.'),
+   ('exigirle cédula de extranjería o pasaporte sellado antes de radicar, porque sin documento colombiano no puede identificarse a quien presenta la petición', 'No se exige un documento colombiano para radicar.'),
+   ('radicarla, pero responderla en un término doble, porque las peticiones de extranjeros tienen plazos más amplios que las de los nacionales', 'Los términos son los mismos.')],
+  'Constitución Política, art. 23; Ley 1437 de 2011, arts. 5 y 13', lib='L1437', d=1, b=3, f='mejor',
+  r='Derecho de petición: de toda persona, nacional o extranjera.'),
+]
+
+EX = {
+'M17q25': "**La regla.** El artículo 5, numeral 6, del CPACA reconoce a las personas el derecho a recibir atención especial y preferente si se trata de personas en situación de discapacidad, niños, niñas, adolescentes, mujeres gestantes o adultos mayores, y en general de personas en estado de indefensión o de debilidad manifiesta. **Interpretación.** La atención preferente realiza la igualdad material (art. 13 de la Constitución): tratar igual a quienes están en condiciones distintas sería injusto. No depende de tener una ventanilla especial ni de la aprobación de los demás usuarios. **En este caso.** El auxiliar atiende primero a la mujer gestante y al adulto mayor, y puede explicar con amabilidad a quien protesta que la ley ordena esa prioridad. **Las trampas.** Confundir igualdad con trato idéntico; condicionarla a una ventanilla; someterla a votación de la fila.",
+'M17q26': "**La regla.** El artículo 7 del CPACA establece como deberes de las autoridades en la atención al público garantizar atención personal como mínimo durante cuarenta horas a la semana (num. 2) y atender a todas las personas que hubieran ingresado a sus oficinas dentro del horario normal de atención (num. 3). **Interpretación.** El horario fija hasta cuándo se permite el ingreso, no hasta cuándo se atiende: quien llegó a tiempo tiene derecho a ser atendido aunque la atención termine después de la hora de cierre. **En este caso.** El auxiliar debe atender y radicar los documentos de las cinco personas que estaban en la sala a las 3:55 p. m. **Las trampas.** Cerrar a la hora exacta; atender solo a los preferentes; recibir documentos sin radicarlos.",
+'M17q27': "**La regla.** El artículo 6 del CPACA señala como deber de las personas observar un trato respetuoso con los servidores públicos (num. 4), y el artículo 7 obliga a las autoridades a dar trato respetuoso, considerado y diligente a todas las personas sin distinción (num. 1). **Interpretación.** El servidor no responde al maltrato con maltrato ni suspende la atención por un momento de molestia; puede recordar con calma el deber de respeto. Solo si hay una amenaza real a la seguridad se acude a los protocolos de la entidad. Los particulares que no ejercen funciones públicas no son sujetos del régimen disciplinario. **En este caso.** La auxiliar actuó bien: mantuvo el trato digno y pidió respeto. **Las trampas.** Negar la atención por un grito; creer que el servidor debe aceptar cualquier trato; querer disciplinar al ciudadano.",
+'M17q28': "**La regla.** El artículo 5, numeral 2, del CPACA reconoce a toda persona el derecho a conocer, salvo expresa reserva legal, el estado de cualquier actuación o trámite y obtener copias, a su costa, de los respectivos documentos. **Interpretación.** El derecho no se limita al momento en que se decide; es la base de la transparencia y del control ciudadano sobre los tiempos de la administración. Puede ejercerse por los canales de atención de la entidad, incluido el teléfono, verificando la identidad cuando haya datos personales. **En este caso.** El auxiliar debió consultar el sistema de radicación e informarle en qué dependencia está y en qué etapa va. **Las trampas.** Esperar la decisión de fondo; exigir una petición escrita; cobrar por informar el estado.",
+'M17q29': "**La regla.** El artículo 7, numeral 8, del CPACA ordena a las autoridades adoptar medios tecnológicos para el trámite y la resolución de peticiones y permitir el uso de medios alternativos para quienes no dispongan de aquellos. El artículo 5, numeral 1, garantiza presentar peticiones verbalmente o por escrito y por cualquier medio idóneo. **Interpretación.** La digitalización facilita los trámites, pero no puede excluir a quienes no tienen conectividad ni habilidades digitales; esa exclusión crea una barrera de acceso. **En este caso.** La auxiliar debía recibir la solicitud presencial o ayudarle a diligenciar el formulario en la sede, y darle el número de radicado. **Las trampas.** Exigir correo electrónico; enviarlo a un familiar; negar el trámite porque es en línea.",
+'M17q30': "**La regla.** El artículo 23 de la Constitución dispone que toda persona tiene derecho a presentar peticiones respetuosas a las autoridades y a obtener pronta resolución. El CPACA, en su artículo 13 (sustituido por la Ley 1755 de 2015), reitera que toda persona tiene derecho a presentar peticiones, y el artículo 5 enumera los derechos de las personas ante las autoridades sin distinción de nacionalidad. **Interpretación.** El derecho de petición es un derecho fundamental de toda persona, también de los extranjeros; los términos de respuesta son los mismos. El documento de su país sirve para identificarlo. **En este caso.** El auxiliar debe radicar la petición y tramitarla en los términos ordinarios. **Las trampas.** Exigir la vía consular; pedir documentos colombianos; inventar plazos dobles.",
+}

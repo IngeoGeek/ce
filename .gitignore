@@ -1,0 +1,6 @@
+fuente/node_modules/
+fuente/dist/
+__pycache__/
+*.pyc
+fuente/tools/BRIEF_TRABAJADORES.md
+fuente/PLAN_generado.md
